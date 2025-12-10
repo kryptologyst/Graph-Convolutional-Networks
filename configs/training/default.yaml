@@ -1,0 +1,28 @@
+# @package training
+
+_target_: src.train.trainer.Trainer
+
+# Training settings
+epochs: 200
+batch_size: null  # Full batch for node classification
+learning_rate: 0.01
+weight_decay: 5e-4
+patience: 50  # Early stopping patience
+
+# Optimizer
+optimizer: Adam
+optimizer_params:
+  lr: 0.01
+  weight_decay: 5e-4
+
+# Scheduler
+scheduler: null
+scheduler_params: {}
+
+# Loss function
+loss: cross_entropy
+
+# Validation
+val_interval: 1
+save_best: true
+save_last: true

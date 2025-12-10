@@ -1,0 +1,28 @@
+# @package _global_
+
+defaults:
+  - _self_
+  - model: gcn
+  - data: cora
+  - training: default
+  - evaluation: node_classification
+
+# Global settings
+seed: 42
+device: auto  # auto, cpu, cuda, mps
+log_level: INFO
+
+# Paths
+data_dir: data
+checkpoint_dir: checkpoints
+assets_dir: assets
+results_dir: results
+
+# Logging
+use_wandb: false
+use_tensorboard: true
+log_interval: 20
+
+# Reproducibility
+deterministic: true
+benchmark: false

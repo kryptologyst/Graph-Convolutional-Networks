@@ -1,0 +1,22 @@
+# @package evaluation
+
+_target_: src.eval.evaluator.NodeClassificationEvaluator
+
+# Metrics to compute
+metrics:
+  - accuracy
+  - f1_micro
+  - f1_macro
+  - roc_auc
+  - precision_macro
+  - recall_macro
+
+# Evaluation settings
+compute_embeddings: true
+save_predictions: true
+save_attention_weights: false  # Only for attention-based models
+
+# Analysis
+degree_analysis: true
+community_analysis: false
+adversarial_robustness: false

@@ -1,0 +1,16 @@
+# @package model
+
+_target_: src.models.graphsage.GraphSAGE
+
+# Model architecture
+in_channels: null  # Will be set from dataset
+hidden_channels: 64
+out_channels: null  # Will be set from dataset
+num_layers: 2
+dropout: 0.5
+use_batch_norm: true
+use_residual: false
+
+# GraphSAGE specific
+aggregator: mean  # mean, max, lstm
+num_samples: [10, 5]  # Number of neighbors to sample per layer

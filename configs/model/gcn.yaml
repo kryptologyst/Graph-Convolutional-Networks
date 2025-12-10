@@ -1,0 +1,18 @@
+# @package model
+
+_target_: src.models.gcn.GCN
+
+# Model architecture
+in_channels: null  # Will be set from dataset
+hidden_channels: 64
+out_channels: null  # Will be set from dataset
+num_layers: 2
+dropout: 0.5
+use_batch_norm: true
+use_residual: false
+use_layer_norm: false
+
+# GCN specific
+add_self_loops: true
+normalize: true
+bias: true
